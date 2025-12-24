@@ -1,0 +1,102 @@
+{
+  "collection_date": "2025-12-24",
+  "collection_time": "2025-12-24T15:30:00Z",
+  "collection_status": "partial",
+  "sources_checked": [
+    "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/CHANGELOG.md",
+    "https://docs.mistral.ai/getting-started/changelog",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://ai.meta.com/blog",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (failed - 403)"
+  ],
+  "items": [
+    {
+      "provider": "Anthropic",
+      "title": "Claude Haiku 3.5 Model Deprecation Announced",
+      "date": "2025-12-19",
+      "summary": "Anthropic announced the deprecation of the Claude Haiku 3.5 model. This affects developers currently using this model who will need to migrate to alternative models.",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "category": "model_release"
+    },
+    {
+      "provider": "Anthropic",
+      "title": "Claude Code 2.0.74 - LSP Support & Terminal Expansion",
+      "date": "2024-12-XX",
+      "summary": "Launched LSP (Language Server Protocol) tool enabling code intelligence features (go-to-definition, find references, hover documentation). Extended /terminal-setup with support for Kitty, Alacritty, Zed, and Warp terminals.",
+      "source_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "category": "feature"
+    },
+    {
+      "provider": "Mistral",
+      "title": "OCR 3 Release (mistral-ocr-2512)",
+      "date": "2024-12-18",
+      "summary": "Introduced OCR 3 with enhanced table formatting capabilities. New table_format parameter allows selection between markdown and html output. Added extract_footer, extract_header, and hyperlinks output options.",
+      "source_url": "https://docs.mistral.ai/getting-started/changelog",
+      "category": "model_release"
+    },
+    {
+      "provider": "Mistral",
+      "title": "Mistral Small Creative (Labs)",
+      "date": "2024-12-16",
+      "summary": "Released labs-mistral-small-creative as an experimental model for creative use cases.",
+      "source_url": "https://docs.mistral.ai/getting-started/changelog",
+      "category": "model_release"
+    },
+    {
+      "provider": "Mistral",
+      "title": "Devstral 2 & Mistral Vibe CLI",
+      "date": "2024-12-09",
+      "summary": "Released Devstral 2 (devstral-2512) and Devstral Small 2 (labs-devstral-small-2512). Devstral 2 achieves 72.2% on SWE-bench Verified. Launched Mistral Vibe, a native CLI built for Devstral enabling end-to-end code automation.",
+      "source_url": "https://docs.mistral.ai/getting-started/changelog",
+      "category": "model_release"
+    },
+    {
+      "provider": "Mistral",
+      "title": "Mistral Large 3 & Ministral 3 Suite",
+      "date": "2024-12-02",
+      "summary": "Released Mistral Large 3 (mistral-large-2512) and three Ministral 3 variants: 3B, 8B, and 14B (ministral-*b-2512). All models released under Apache 2.0 license.",
+      "source_url": "https://docs.mistral.ai/getting-started/changelog",
+      "category": "model_release"
+    },
+    {
+      "provider": "Meta",
+      "title": "SAM Audio: First Unified Multimodal Model for Audio Separation",
+      "date": "2024-12-16",
+      "summary": "SAM Audio transforms audio processing by making it easy to isolate any sound from complex audio mixtures using natural, multimodal prompts. Expands Meta's Segment Anything model family into audio processing.",
+      "source_url": "https://ai.meta.com/blog",
+      "category": "model_release"
+    },
+    {
+      "provider": "Meta",
+      "title": "DINO and SAM Modernizing Medical Triage Practices",
+      "date": "2024-12-18",
+      "summary": "Teams at the University of Pennsylvania are leveraging Meta's advanced AI models to bring cutting-edge automation to emergency response medical triage.",
+      "source_url": "https://ai.meta.com/blog",
+      "category": "other"
+    },
+    {
+      "provider": "Meta",
+      "title": "SAM for Flood Emergency Response",
+      "date": "2024-12-18",
+      "summary": "Meta collaborates with Universities Space Research Association to support water observing systems established by the U.S. Geological Survey using SAM technology for disaster response.",
+      "source_url": "https://ai.meta.com/blog",
+      "category": "other"
+    }
+  ],
+  "collection_summary": {
+    "total_items": 9,
+    "by_provider": {
+      "Anthropic": 2,
+      "Mistral": 4,
+      "Meta": 3,
+      "OpenAI": 0,
+      "Google": 0
+    },
+    "high_priority_count": 7
+  },
+  "issues": [
+    "OpenAI ChatGPT release notes returned 403 Forbidden error",
+    "Google sources not fetched (time constraint)",
+    "Some exact dates missing from Claude Code changelog"
+  ]
+}

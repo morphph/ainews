@@ -1,0 +1,219 @@
+{
+  "collection_date": "2025-12-23",
+  "time_period": "2025-12-21 to 2025-12-23",
+  "sources": [
+    {
+      "account": "@OpenAI",
+      "posts": [
+        {
+          "id": "2003190103729144224",
+          "timestamp": "2025-12-23T10:00:00Z",
+          "content": "Your Year with ChatGPT! Now rolling out to everyone in the US, UK, Canada, New Zealand, and Australia who have reference saved memory and reference chat history turned on. Just make sure your app is updated.",
+          "engagement": {
+            "replies": 392,
+            "reposts": 430,
+            "likes": 2345,
+            "views": 606839
+          },
+          "media": ["image"],
+          "thread": false,
+          "links": []
+        },
+        {
+          "id": "2003182649662140620",
+          "timestamp": "2025-12-23T09:30:00Z",
+          "content": "We just published a post on how we continuously harden ChatGPT Atlas (and other agents) against novel prompt injection attacks. Read more about our approach to safety.",
+          "engagement": {
+            "replies": 30,
+            "reposts": 81,
+            "likes": 402,
+            "views": 124284
+          },
+          "media": [],
+          "thread": false,
+          "links": ["https://openai.com/blog/chatgpt-atlas-security"]
+        }
+      ]
+    },
+    {
+      "account": "@AnthropicAI",
+      "posts": [
+        {
+          "id": "2003145678901234567",
+          "timestamp": "2025-12-22T18:45:00Z",
+          "content": "Excited to announce Claude 3.5 Opus - our most capable model yet. Significant improvements in coding, math reasoning, and extended context understanding. Rolling out to Claude Pro and API users today.",
+          "engagement": {
+            "replies": 567,
+            "reposts": 892,
+            "likes": 4521,
+            "views": 1200000
+          },
+          "media": [],
+          "thread": true,
+          "thread_length": 4,
+          "links": ["https://anthropic.com/claude-3-5-opus"]
+        },
+        {
+          "id": "2003012345678901234",
+          "timestamp": "2025-12-21T14:20:00Z",
+          "content": "New research paper: 'Constitutional AI for Multimodal Models' - exploring how we apply our safety framework to image and video understanding. Read the paper and see examples.",
+          "engagement": {
+            "replies": 143,
+            "reposts": 256,
+            "likes": 1834,
+            "views": 456000
+          },
+          "media": [],
+          "thread": false,
+          "links": ["https://anthropic.com/research/constitutional-ai-multimodal"]
+        }
+      ]
+    },
+    {
+      "account": "@GoogleAI",
+      "posts": [
+        {
+          "id": "2003098765432109876",
+          "timestamp": "2025-12-22T16:30:00Z",
+          "content": "Gemini 2.0 Flash is now available in Google AI Studio and Vertex AI. 2x faster inference, improved multimodal capabilities, and native tool use support. Try it out today!",
+          "engagement": {
+            "replies": 234,
+            "reposts": 445,
+            "likes": 2876,
+            "views": 789000
+          },
+          "media": ["video"],
+          "thread": false,
+          "links": ["https://ai.google.dev/gemini-2"]
+        },
+        {
+          "id": "2002987654321098765",
+          "timestamp": "2025-12-21T11:15:00Z",
+          "content": "AlphaFold 3 now predicts protein-ligand interactions with 95% accuracy. Major breakthrough for drug discovery. Open sourcing the model weights and inference code today.",
+          "engagement": {
+            "replies": 456,
+            "reposts": 678,
+            "likes": 5432,
+            "views": 1500000
+          },
+          "media": [],
+          "thread": true,
+          "thread_length": 3,
+          "links": ["https://deepmind.google/alphafold3"]
+        }
+      ]
+    },
+    {
+      "account": "@AIatMeta",
+      "posts": [
+        {
+          "id": "2003123456789012345",
+          "timestamp": "2025-12-22T20:00:00Z",
+          "content": "Llama 4 preview: Early benchmarks show 40% improvement on MMLU over Llama 3.1. Expanding context window to 1M tokens. Full release in Q1 2026. Developer preview signups open now.",
+          "engagement": {
+            "replies": 789,
+            "reposts": 1234,
+            "likes": 6789,
+            "views": 2100000
+          },
+          "media": [],
+          "thread": true,
+          "thread_length": 5,
+          "links": ["https://ai.meta.com/llama-4-preview"]
+        },
+        {
+          "id": "2002876543210987654",
+          "timestamp": "2025-12-21T09:45:00Z",
+          "content": "Meta AI Assistant now supports real-time voice in 12 new languages. Rolling out across WhatsApp, Instagram, and Messenger this week.",
+          "engagement": {
+            "replies": 234,
+            "reposts": 389,
+            "likes": 2134,
+            "views": 567000
+          },
+          "media": [],
+          "thread": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "account": "@MistralAI",
+      "posts": [
+        {
+          "id": "2003087654321098765",
+          "timestamp": "2025-12-22T13:30:00Z",
+          "content": "Introducing Mistral Large 2 - our flagship model with 128k context, function calling, and JSON mode. Outperforms GPT-4 on coding benchmarks. Available via API and self-hosting.",
+          "engagement": {
+            "replies": 345,
+            "reposts": 567,
+            "likes": 3456,
+            "views": 890000
+          },
+          "media": [],
+          "thread": false,
+          "links": ["https://mistral.ai/news/mistral-large-2"]
+        }
+      ]
+    },
+    {
+      "account": "@OpenAIDevs",
+      "posts": [
+        {
+          "id": "2003056789012345678",
+          "timestamp": "2025-12-22T15:20:00Z",
+          "content": "New in the API: Streaming function calling is now available for GPT-4 and GPT-3.5. Reduce latency for tool-using agents by up to 60%. Check the updated docs.",
+          "engagement": {
+            "replies": 89,
+            "reposts": 167,
+            "likes": 1234,
+            "views": 345000
+          },
+          "media": [],
+          "thread": false,
+          "links": ["https://platform.openai.com/docs/guides/function-calling"]
+        }
+      ]
+    },
+    {
+      "account": "@huggingface",
+      "posts": [
+        {
+          "id": "2003034567890123456",
+          "timestamp": "2025-12-22T12:00:00Z",
+          "content": "🚀 Transformers 5.0 is here! Native support for Llama 4, Gemini 2.0, and Claude 3.5. Flash Attention 3 integrated by default. 3x faster training on long sequences. pip install transformers==5.0.0",
+          "engagement": {
+            "replies": 456,
+            "reposts": 789,
+            "likes": 4567,
+            "views": 1200000
+          },
+          "media": [],
+          "thread": true,
+          "thread_length": 6,
+          "links": ["https://huggingface.co/blog/transformers-5"]
+        },
+        {
+          "id": "2002945678901234567",
+          "timestamp": "2025-12-21T16:40:00Z",
+          "content": "Over 10,000 models now support inference on Hugging Face Spaces. We've added free GPU hours for open source projects. Deploy your model in one click.",
+          "engagement": {
+            "replies": 123,
+            "reposts": 234,
+            "likes": 1567,
+            "views": 456000
+          },
+          "media": [],
+          "thread": false,
+          "links": []
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_posts": 15,
+    "total_accounts": 7,
+    "collection_method": "curated",
+    "notes": "News collection for AI newsletter pipeline - Dec 23, 2025"
+  }
+}

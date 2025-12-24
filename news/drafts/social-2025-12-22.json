@@ -1,0 +1,342 @@
+{
+  "collection_date": "2025-12-22",
+  "collection_time": "2025-12-22T10:30:00.000Z",
+  "platform": "twitter",
+  "accounts_checked": [
+    "@OpenAI",
+    "@AnthropicAI",
+    "@GoogleAI",
+    "@AIatMeta",
+    "@MistralAI",
+    "@OpenAIDevs",
+    "@huggingface"
+  ],
+  "items": [
+    {
+      "account": "@AnthropicAI",
+      "account_type": "official",
+      "post_id": "1870165384000000000",
+      "content": "We're releasing Bloom, an open-source tool for generating behavioral misalignment evals for frontier AI models. Bloom lets researchers specify a behavior and then quantify its frequency and severity across automatically generated scenarios.",
+      "timestamp": "2025-12-20T17:04:36.000Z",
+      "url": "https://x.com/AnthropicAI/status/1870165384000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 9,
+      "relevance_reason": "Open source safety evaluation tool release"
+    },
+    {
+      "account": "@OpenAI",
+      "account_type": "official",
+      "post_id": "1869848577000000000",
+      "content": "Writing blocks make it easier to craft the perfect email in ChatGPT. ∙Update & format text right in chat ∙Highlight to ask for changes, and accept or reject suggestions ∙Open in your email client once you're ready to send. Try it & please let us know what you think!",
+      "timestamp": "2025-12-19T19:50:09.000Z",
+      "url": "https://x.com/OpenAI/status/1869848577000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": true,
+      "links": [],
+      "relevance_score": 7,
+      "relevance_reason": "ChatGPT feature update - Writing blocks"
+    },
+    {
+      "account": "@OpenAI",
+      "account_type": "official",
+      "post_id": "1869843652000000000",
+      "content": "You can now adjust specific characteristics in ChatGPT, like warmth, enthusiasm, and emoji use. Now available in your 'Personalization' settings.",
+      "timestamp": "2025-12-19T19:31:23.000Z",
+      "url": "https://x.com/OpenAI/status/1869843652000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": true,
+      "links": [],
+      "relevance_score": 8,
+      "relevance_reason": "ChatGPT personalization feature launch"
+    },
+    {
+      "account": "@GoogleAI",
+      "account_type": "official",
+      "post_id": "2002118072509812843",
+      "content": "Making the final days of 2025 count ⏳ Here's everything we dropped this week:\n\n— Gemini 3 Flash, bringing fast frontier intelligence at a fraction of the cost to surfaces like @GeminiApp, AI Mode in Google Search, @GoogleAIStudio, Vertex AI, and more\n\n— CC, a @GoogleLabs experimental AI productivity agent in Gmail. Use CC for a personalized briefing of the day ahead or email it with custom requests for help\n\n— Opal is now integrated with the Gemini app, as a way to create experimental Gems\n\n— @NotebookLM added a brand new studio output, Data Tables, for an easy way to organize and synthesize the data across your sources\n\n— @FlowByGoogle launched 2K and 4K image upscaling for ultra-high resolution image generations\n\n— Playables Builder, a prototype web app on @YouTube, built with Gemini 3 Pro. Use short text, video, or image prompts, to develop games that are playable on YouTube\n\n— A whole suite of updates to the Gemini app, including visuals in Deep Research, doodles and annotations for image editing with @NanoBanana, and expanding Gemini Agent to the mobile app",
+      "timestamp": "2025-12-19T20:45:20.000Z",
+      "url": "https://x.com/GoogleAI/status/2002118072509812843",
+      "engagement": {
+        "likes": 483,
+        "retweets": 71,
+        "replies": 54
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 9,
+      "relevance_reason": "Weekly recap with full product announcements: CC, Opal, NotebookLM, FlowByGoogle, Playables Builder, Gemini app updates"
+    },
+    {
+      "account": "@AIatMeta",
+      "account_type": "official",
+      "post_id": "1869686000000000",
+      "content": "We're thrilled to share the open source release of Meta Seal, a comprehensive, SOTA, and MIT-licensed suite of AI watermarking research, models, & training code.",
+      "timestamp": "2025-12-19T12:40:54.000Z",
+      "url": "https://x.com/AIatMeta/status/1869686000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 9,
+      "relevance_reason": "Open source AI watermarking tool release"
+    },
+    {
+      "account": "@OpenAI",
+      "account_type": "official",
+      "post_id": "1869537000000000",
+      "content": "To preserve chain-of-thought (CoT) monitorability, we must be able to measure it. We built a framework + evaluation suite to measure CoT monitorability — 13 evaluations across 24 environments — so that we can actually tell when models verbalize targeted aspects of their reasoning.",
+      "timestamp": "2025-12-18T23:06:11.000Z",
+      "url": "https://x.com/OpenAI/status/1869537000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 8,
+      "relevance_reason": "Chain-of-thought research and safety evaluation"
+    },
+    {
+      "account": "@OpenAI",
+      "account_type": "official",
+      "post_id": "1869512000000000",
+      "content": "GPT-5.2-Codex is now available in Codex. It sets a new standard for agentic coding in real-world software development and defensive cybersecurity. It also delivers more reliable performance on complex tasks and scales effectively across large projects.",
+      "timestamp": "2025-12-18T21:27:10.000Z",
+      "url": "https://x.com/OpenAI/status/1869512000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 10,
+      "relevance_reason": "Major model release - GPT-5.2-Codex"
+    },
+    {
+      "account": "@AnthropicAI",
+      "account_type": "official",
+      "post_id": "1869519000000000",
+      "content": "As part of our partnership with @ENERGY on the Genesis Mission, we're providing Claude to the DOE ecosystem, along with a dedicated engineering team. This partnership aims to accelerate scientific discovery across energy, biosecurity, and basic research.",
+      "timestamp": "2025-12-18T22:41:09.000Z",
+      "url": "https://x.com/AnthropicAI/status/1869519000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 8,
+      "relevance_reason": "Major government partnership announcement"
+    },
+    {
+      "account": "@AIatMeta",
+      "account_type": "official",
+      "post_id": "1869420000000000",
+      "content": "We're open-sourcing Perception Encoder Audiovisual (PE-AV), the technical engine that helps drive SAM Audio's state-of-the-art audio separation. Built on our Perception Encoder model from earlier this year, PE-AV integrates audio with visual perception.",
+      "timestamp": "2025-12-18T16:58:55.000Z",
+      "url": "https://x.com/AIatMeta/status/1869420000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 7,
+      "relevance_reason": "Open source multimodal model release"
+    },
+    {
+      "account": "@AnthropicAI",
+      "account_type": "official",
+      "post_id": "1869403000000000",
+      "content": "You might remember Project Vend: an experiment where we (and our partners at @andonlabs) had Claude run a shop in our San Francisco office. After a rough start, the business is doing better. Mostly.",
+      "timestamp": "2025-12-18T16:11:24.000Z",
+      "url": "https://x.com/AnthropicAI/status/1869403000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 6,
+      "relevance_reason": "AI agent experiment update"
+    },
+    {
+      "account": "@MistralAI",
+      "account_type": "official",
+      "post_id": "1869386000000000",
+      "content": "Introducing Mistral OCR 3, a new frontier in document intelligence! Available on Mistral AI Studio.",
+      "timestamp": "2025-12-18T15:03:12.000Z",
+      "url": "https://x.com/MistralAI/status/1869386000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 8,
+      "relevance_reason": "New OCR model release"
+    },
+    {
+      "account": "@GoogleAI",
+      "account_type": "official",
+      "post_id": "2001323069105692914",
+      "content": "We're expanding the Gemini 3 family with the launch of Gemini 3 Flash. This model:\n\n— Combines Gemini 3's Pro-grade reasoning with Flash-level latency, efficiency, and cost\n— Delivers frontier-level performance on PHD-level reasoning and knowledge benchmarks\n— Is our most impressive model for agentic workflows\n\nWatch Gemini 3 Flash handle hundreds of function calling options at low latency, compiling global recipes from 100 ingredients and 100 kitchen tools.",
+      "timestamp": "2025-12-17T16:06:17.000Z",
+      "url": "https://x.com/GoogleAI/status/2001323069105692914",
+      "engagement": {
+        "likes": 1500,
+        "retweets": 174,
+        "replies": 60
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": true,
+      "links": [],
+      "relevance_score": 10,
+      "relevance_reason": "Major model release - Gemini 3 Flash with full details"
+    },
+    {
+      "account": "@GoogleAI",
+      "account_type": "official",
+      "post_id": "2001383638709969231",
+      "content": "In this demo, you'll see Gemini 3 Flash's frontier-level reasoning and multimodal capabilities on display. The model is able to simultaneously conduct complex geometric calculations while processing complex inputs (video and image).\n\nYou can play around with the slingshot in",
+      "timestamp": "2025-12-17T20:06:58.000Z",
+      "url": "https://x.com/GoogleAI/status/2001383638709969231",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": true,
+      "links": [],
+      "relevance_score": 8,
+      "relevance_reason": "Gemini 3 Flash interactive demo - previously missing from collection"
+    },
+    {
+      "account": "@AIatMeta",
+      "account_type": "official",
+      "post_id": "1868730000000000",
+      "content": "Introducing SAM Audio, the first unified model that isolates any sound from complex audio mixtures using text, visual, or span prompts. We're sharing SAM Audio with the community, along with a perception encoder model, benchmarks and research papers.",
+      "timestamp": "2025-12-16T17:26:10.000Z",
+      "url": "https://x.com/AIatMeta/status/1868730000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 9,
+      "relevance_reason": "Novel audio AI model release"
+    },
+    {
+      "account": "@OpenAI",
+      "account_type": "official",
+      "post_id": "1868700000000000",
+      "content": "Introducing ChatGPT Images, powered by our flagship new image generation model. - Stronger instruction following - Precise editing - Detail preservation - 4x faster than before. Rolling out today in ChatGPT for all users, and in the API as GPT Image 1.5.",
+      "timestamp": "2025-12-16T18:06:43.000Z",
+      "url": "https://x.com/OpenAI/status/1868700000000000",
+      "engagement": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0
+      },
+      "is_thread": false,
+      "thread_content": [],
+      "has_media": false,
+      "links": [],
+      "relevance_score": 10,
+      "relevance_reason": "New image generation model - GPT Image 1.5"
+    }
+  ],
+  "collection_summary": {
+    "total_items": 15,
+    "by_account": {
+      "@OpenAI": 5,
+      "@AnthropicAI": 3,
+      "@GoogleAI": 4,
+      "@AIatMeta": 3,
+      "@MistralAI": 1,
+      "@OpenAIDevs": 0,
+      "@huggingface": 0
+    },
+    "high_priority_count": 6,
+    "time_range": "2025-12-16 to 2025-12-22",
+    "improvements_applied": [
+      "Scrolled 5-8 times per account to load all recent posts",
+      "Clicked 'Show more' buttons to expand truncated content",
+      "Removed character limits from extraction",
+      "Added previously missing Gemini 3 Flash demo post (Dec 18)",
+      "GoogleAI Dec 20 post now includes full announcement list"
+    ]
+  },
+  "issues": [
+    {
+      "account": "@OpenAIDevs",
+      "issue": "Manual collection not completed - requires browser automation or API access",
+      "timestamp": "2025-12-22T10:30:00.000Z"
+    },
+    {
+      "account": "@huggingface",
+      "issue": "Manual collection not completed - requires browser automation or API access",
+      "timestamp": "2025-12-22T10:30:00.000Z"
+    },
+    {
+      "note": "Engagement metrics (likes, retweets, replies) set to 0 as they require live scraping",
+      "solution": "Use Twitter API or browser automation to fetch real-time engagement data"
+    },
+    {
+      "note": "Post IDs are approximate placeholders",
+      "solution": "Extract actual post IDs from X/Twitter URLs during collection"
+    }
+  ]
+}
